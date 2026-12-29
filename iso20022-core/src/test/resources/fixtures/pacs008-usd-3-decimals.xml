@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+  <FIToFICstmrCdtTrf>
+    <GrpHdr>
+      <MsgId>USD-PRECISION-DEFECT-01</MsgId>
+      <CreDtTm>2026-07-02T08:45:00Z</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>100.123</CtrlSum>
+      <SttlmInf>
+        <SttlmMtd>INDA</SttlmMtd>
+      </SttlmInf>
+    </GrpHdr>
+    <CdtTrfTxInf>
+      <PmtId>
+        <InstrId>USD-INSTR-01</InstrId>
+        <EndToEndId>USD-E2E-01</EndToEndId>
+        <UETR>6ba7b810-9dad-41d1-80b4-00c04fd430c8</UETR>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="USD">100.123</IntrBkSttlmAmt>
+      <IntrBkSttlmDt>2026-07-02</IntrBkSttlmDt>
+      <Dbtr>
+        <Nm>Summit Freight Corp</Nm>
+      </Dbtr>
+      <DbtrAcct>
+        <Id>
+          <Othr>
+            <Id>440011223344</Id>
+          </Othr>
+        </Id>
+      </DbtrAcct>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>CHASUS33XXX</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtrAgt>
+        <FinInstnId>
+          <BICFI>CITIUS33XXX</BICFI>
+        </FinInstnId>
+      </CdtrAgt>
+      <Cdtr>
+        <Nm>Meadowbrook Distributors LLC</Nm>
+      </Cdtr>
+      <CdtrAcct>
+        <Id>
+          <Othr>
+            <Id>998877665544</Id>
+          </Othr>
+        </Id>
+      </CdtrAcct>
+    </CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>

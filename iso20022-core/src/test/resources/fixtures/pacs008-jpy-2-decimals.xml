@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+  <FIToFICstmrCdtTrf>
+    <GrpHdr>
+      <MsgId>JPY-PRECISION-DEFECT-01</MsgId>
+      <CreDtTm>2026-07-03T02:10:00+09:00</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>5000.50</CtrlSum>
+      <SttlmInf>
+        <SttlmMtd>INDA</SttlmMtd>
+      </SttlmInf>
+    </GrpHdr>
+    <CdtTrfTxInf>
+      <PmtId>
+        <EndToEndId>JPY-E2E-01</EndToEndId>
+        <UETR>c9b1a2d3-e4f5-4678-9abc-def012345678</UETR>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="JPY">5000.50</IntrBkSttlmAmt>
+      <IntrBkSttlmDt>2026-07-03</IntrBkSttlmDt>
+      <Dbtr>
+        <Nm>Pacific Harbor Trading KK</Nm>
+      </Dbtr>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>BOTKJPJT</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtrAgt>
+        <FinInstnId>
+          <BICFI>SMBCJPJT</BICFI>
+        </FinInstnId>
+      </CdtrAgt>
+      <Cdtr>
+        <Nm>Kanto Optical Supplies KK</Nm>
+      </Cdtr>
+    </CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>

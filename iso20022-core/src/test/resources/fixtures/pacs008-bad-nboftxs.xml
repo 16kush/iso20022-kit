@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+  <FIToFICstmrCdtTrf>
+    <GrpHdr>
+      <MsgId>NBOFTXS-MISMATCH-20260705</MsgId>
+      <CreDtTm>2026-07-05T10:00:00Z</CreDtTm>
+      <NbOfTxs>3</NbOfTxs>
+      <CtrlSum>900.00</CtrlSum>
+      <SttlmInf>
+        <SttlmMtd>INDA</SttlmMtd>
+      </SttlmInf>
+    </GrpHdr>
+    <CdtTrfTxInf>
+      <PmtId>
+        <EndToEndId>NB-E2E-001</EndToEndId>
+        <UETR>33333333-4444-4555-a666-777777777777</UETR>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="EUR">400.00</IntrBkSttlmAmt>
+      <IntrBkSttlmDt>2026-07-05</IntrBkSttlmDt>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>DEUTDEFF</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtrAgt>
+        <FinInstnId>
+          <BICFI>BNPAFRPP</BICFI>
+        </FinInstnId>
+      </CdtrAgt>
+    </CdtTrfTxInf>
+    <CdtTrfTxInf>
+      <PmtId>
+        <EndToEndId>NB-E2E-002</EndToEndId>
+        <UETR>44444444-5555-4666-b777-888888888888</UETR>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="EUR">500.00</IntrBkSttlmAmt>
+      <IntrBkSttlmDt>2026-07-05</IntrBkSttlmDt>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>DEUTDEFF</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtrAgt>
+        <FinInstnId>
+          <BICFI>ABNANL2A</BICFI>
+        </FinInstnId>
+      </CdtrAgt>
+    </CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.009.001.08">
+  <FICdtTrf>
+    <GrpHdr>
+      <MsgId>BAD-LEI-BIC-20260707</MsgId>
+      <CreDtTm>2026-07-07T07:30:00Z</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>100000.00</CtrlSum>
+      <SttlmInf>
+        <SttlmMtd>CLRG</SttlmMtd>
+      </SttlmInf>
+    </GrpHdr>
+    <CdtTrfTxInf>
+      <PmtId>
+        <EndToEndId>LEI-BIC-E2E-001</EndToEndId>
+        <UETR>77777777-8888-4999-9aaa-bbbbbbbbbbbb</UETR>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="USD">100000.00</IntrBkSttlmAmt>
+      <IntrBkSttlmDt>2026-07-07</IntrBkSttlmDt>
+      <Dbtr>
+        <FinInstnId>
+          <BICFI>TESTZZFF</BICFI>
+          <LEI>5493006MHB84DD0ZWV19</LEI>
+        </FinInstnId>
+      </Dbtr>
+      <Cdtr>
+        <FinInstnId>
+          <BICFI>CHASUS33XXX</BICFI>
+          <LEI>7LTWFZYICNSX8D621K86</LEI>
+        </FinInstnId>
+      </Cdtr>
+    </CdtTrfTxInf>
+  </FICdtTrf>
+</Document>
