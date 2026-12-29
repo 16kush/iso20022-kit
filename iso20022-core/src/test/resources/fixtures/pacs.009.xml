@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.009.001.08">
+  <FICdtTrf>
+    <GrpHdr>
+      <MsgId>MSG-PACS009-20260615-0001</MsgId>
+      <CreDtTm>2026-06-15T11:00:00+02:00</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>250000.00</CtrlSum>
+      <SttlmInf>
+        <SttlmMtd>CLRG</SttlmMtd>
+      </SttlmInf>
+    </GrpHdr>
+    <CdtTrfTxInf>
+      <PmtId>
+        <InstrId>FI-INSTR-009-01</InstrId>
+        <EndToEndId>FI-E2E-009-01</EndToEndId>
+        <TxId>FI-TX-009-01</TxId>
+        <UETR>f47ac10b-58cc-4372-a567-0e02b2c3d479</UETR>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="USD">250000.00</IntrBkSttlmAmt>
+      <IntrBkSttlmDt>2026-06-15</IntrBkSttlmDt>
+      <Dbtr>
+        <FinInstnId>
+          <BICFI>DEUTDEFF</BICFI>
+          <LEI>5493006MHB84DD0ZWV18</LEI>
+        </FinInstnId>
+      </Dbtr>
+      <Cdtr>
+        <FinInstnId>
+          <BICFI>CHASUS33XXX</BICFI>
+          <LEI>529900T8BM49AURSDO55</LEI>
+        </FinInstnId>
+      </Cdtr>
+    </CdtTrfTxInf>
+  </FICdtTrf>
+</Document>
