@@ -20,3 +20,42 @@ jobs:
           cache: maven
       - run: mvn -B -ntp test
       - run: mvn -B -ntp -DskipTests package
+      - name: CLI SARIF smoke check
+        run: |
+          java -jar iso20022-cli/target/iso20022-cli.jar --version
+          cat <<'EOF' > "$RUNNER_TEMP/smoke-defect.xml"
+          <?xml version="1.0" encoding="UTF-8"?>
+          <Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+            <FIToFICstmrCdtTrf>
+              <GrpHdr>
+                <MsgId>SMOKE-1</MsgId>
+                <CreDtTm>2026-01-15T10:00:00Z</CreDtTm>
+                <NbOfTxs>1</NbOfTxs>
+              </GrpHdr>
+              <CdtTrfTxInf>
+                <PmtId>
+                  <EndToEndId>E2E-SMOKE-1</EndToEndId>
+                </PmtId>
+                <IntrBkSttlmAmt Ccy="USD">10.123</IntrBkSttlmAmt>
+                <CdtrAcct>
+                  <Id>
+                    <IBAN>DE00370400440532013000</IBAN>
+                  </Id>
+                </CdtrAcct>
+              </CdtTrfTxInf>
+            </FIToFICstmrCdtTrf>
+          </Document>
+          EOF
+          rc=0
+          java -jar iso20022-cli/target/iso20022-cli.jar validate --format sarif --redact-pii "$RUNNER_TEMP/smoke-defect.xml" > "$RUNNER_TEMP/smoke.sarif" || rc=$?
+          test "$rc" -eq 2
+          python3 - "$RUNNER_TEMP/smoke.sarif" <<'PY'
+          import json, sys
+          raw = open(sys.argv[1], encoding="utf-8").read()
+          assert "DE00370400440532013000" not in raw, "Raw IBAN leaked into SARIF output"
+          data = json.loads(raw)
+          assert data["version"] == "2.1.0", f"Unexpected SARIF version: {data['version']}"
+          results = data["runs"][0]["results"]
+          rule_ids = {r["ruleId"] for r in results}
+          assert "ISO-CCY-002" in rule_ids and "ISO-IBAN-001" in rule_ids, rule_ids
+          PY
